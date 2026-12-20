@@ -47,9 +47,31 @@ O projeto está em evolução, com foco em:
 Os módulos CRM e Service possuem versões demonstrativas.
 A integração do ecossistema está em planejamento.
 
+---
+
+## 📸 Demonstração do NEXUS CRM
+
+O NEXUS CRM é uma aplicação demonstrativa
+voltada ao cadastro, consulta e gerenciamento
+de registros de clientes.
+
+### 💻 Interface do sistema
+
+![Interface demonstrativa do NEXUS CRM](nexus-crm%20%282%29.png)
+
+### 🔹 Funcionalidades demonstradas
+
+- Cadastro de registros
+- Listagem de informações
+- Pesquisa de registros
+- Edição de informações
+- Exclusão de registros
+- Contador de registros cadastrados
 ## 👨‍💻 Responsável
 
 Alexandre Gatti Pietzak
+
+
 
 Projeto pessoal de desenvolvimento tecnológico
 e construção de portfólio profissional.
