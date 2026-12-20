@@ -69,6 +69,25 @@ de registros de clientes.
 - Contador de registros cadastrados
 ## 👨‍💻 Responsável
 
+---
+
+## 🛠️ NEXUS Service | Demonstração
+
+O NEXUS Service é uma aplicação demonstrativa para
+registro e acompanhamento de solicitações de atendimento.
+
+### 📸 Interface do sistema
+
+![Interface do NEXUS Service](nexus-service.png)
+
+### 🔹 Funcionalidades
+
+- Cadastro de solicitações
+- Pesquisa de registros
+- Classificação por prioridade
+- Acompanhamento de status
+- Edição e exclusão de registros
+
 Alexandre Gatti Pietzak
 
 
