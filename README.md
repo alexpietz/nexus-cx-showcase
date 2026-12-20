@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="nexus_cx_logo.png" alt="Logo NEXUS CX" width="300">
+</p>
+
 # 🚀 NEXUS CX
 
 ### Ecossistema de Relacionamento | Clientes • Vendas • Serviços
